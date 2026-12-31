@@ -1,1 +1,1 @@
-puts "before"
+puts "こんにちは、mruby!"
